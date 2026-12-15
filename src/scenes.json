@@ -1,7 +1,7 @@
 [
   {
     "kind": "opening",
-    "seconds": 32,
+    "seconds": 31,
     "label": "PRESENCE GATE",
     "title": "トビラの向こうに、誰かの明日。",
     "subtitle": "プレゼンスゲート / TOBIRAPOLISの世界観を宿した、動くトビラ型デバイス",
@@ -14,7 +14,7 @@
   },
   {
     "kind": "concept",
-    "seconds": 30,
+    "seconds": 29,
     "label": "01 / CONCEPT",
     "title": "友達の街を、トビラから感じる。",
     "subtitle": "液晶付きドアの演出を超え、未来の天気と風まで連動する新しい体験へ。",
@@ -40,20 +40,20 @@
   },
   {
     "kind": "beforeDemo",
-    "seconds": 34,
+    "seconds": 27,
     "label": "02 / EXPERIENCE REVIEW",
     "title": "迷わず使える、3ステップの直感操作。",
     "subtitle": "ツマミひとつで操作が完結し、映像・開閉・風で反応をわかりやすく提示。",
     "bullets": [
       "① ツマミを回して押し、友達と日付を2ステップ選択",
       "② 操作ガイドや動作中表示で、初めてでも迷わないUI",
-      "③ 終了操作に加え、60秒無操作で自動復帰する安全設計"
+      "③ 終了操作でトビラを閉じ、ここから各部の仕組みを詳しく解説"
     ],
     "caption": "ロータリーエンコーダーの回転・押下だけで完結し、操作結果が視覚と風で明確に返ります。"
   },
   {
     "kind": "flow",
-    "seconds": 34,
+    "seconds": 32,
     "label": "03 / PROGRESS & DESIGN",
     "title": "古代ギリシャの造形を、動く実機へ。",
     "subtitle": "TOBIRAPOLISのモチーフを宿した外観と、中間報告からの実装進展。",
@@ -66,7 +66,7 @@
   },
   {
     "kind": "map",
-    "seconds": 28,
+    "seconds": 27,
     "label": "04 / PLACE",
     "title": "地図から、会いに行く相手を選ぶ。",
     "subtitle": "地名入力を省き、日本地図上の友達の名前を選ぶ直感的な入口。",
@@ -79,33 +79,33 @@
   },
   {
     "kind": "date",
-    "seconds": 24,
+    "seconds": 16,
     "label": "05 / DATE",
     "title": "次に、見たい日付を選ぶ。",
     "subtitle": "「どこ」と「いつ」の2ステップで、天気取得の条件を決定。",
     "bullets": [
       "場所：選択した友達の街",
       "日付：今日から15日後までをツマミで選択",
-      "選択直後に自動で天気を取得し、トビラが開く"
+      "この2つを、天気情報の取得条件にする"
     ],
     "caption": "選択範囲は今日から15日後まで。画面の案内表示に沿って迷わず決定できます。"
   },
   {
     "kind": "data",
-    "seconds": 26,
+    "seconds": 23,
     "label": "06 / WEATHER DATA",
     "title": "実際の天気予報を、体験のきっかけに。",
     "subtitle": "選んだ条件からWeb APIで天気を取得し、対応する映像を決定。",
     "bullets": [
       "選択した「場所 ＋ 日付」をWeb APIへ問い合わせ",
       "取得した実際の予報データを4つの天気区分へ判定",
-      "固定の演出ではなく、現地のリアルな天気と景色を連動"
+      "仲間の街の実際の天気予報と景色を連動"
     ],
     "caption": "表示する景色は、選択した場所と日付で実際に取得した天気情報に基づいています。"
   },
   {
     "kind": "worlds",
-    "seconds": 30,
+    "seconds": 29,
     "label": "07 / WORLD MAKING",
     "title": "4つの天気に、4つのVRワールド。",
     "subtitle": "Raspberry Piの負荷を抑えて安定再生する、事前収録方式を選定。",
@@ -118,33 +118,33 @@
   },
   {
     "kind": "wind",
-    "seconds": 26,
+    "seconds": 16,
     "label": "08 / HARDWARE",
     "title": "映像が始まると、風も動き出す。",
-    "subtitle": "土台のファンからダクト経由で送風し、安全制御で確実に停止。",
+    "subtitle": "土台のファン → ダクト → 画面側へ送風。",
     "bullets": [
-      "土台のファンで風を起こし、ダクトを通して画面側へ送風",
-      "初回映像の表示後にファンを自動ONし、臨場感を演出",
-      "終了操作・60秒無操作復帰・異常時は自動でOFFにする安全設計"
+      "土台のファンで風を起こす",
+      "ダクトを通して画面側へ送風",
+      "天気映像の表示開始に合わせて送風し、臨場感を演出"
     ],
-    "caption": "景色と連動して画面側から風が届き、使い終わりや異常時にも確実に停止します。"
+    "caption": "景色と一緒に、画面側から風が届きます。"
   },
   {
     "kind": "integration",
-    "seconds": 37,
+    "seconds": 27,
     "label": "09 / SYSTEM",
     "title": "目的に合った技術で、Piに統合。",
-    "subtitle": "Pythonで一貫制御し、処理分離と自作回路で実機動作を安定化。",
+    "subtitle": "Pythonで一貫制御し、自作回路で実機動作を安定化。",
     "bullets": [
       "選定理由：Raspberry Pi＋PythonでAPI・UI・GPIOを一貫統合",
-      "ソフト工夫：PySide6の画面処理と、通信・GPIO制御を分離",
+      "ソフト構成：Web API・PySide6・lgpioを1台・1言語で実装",
       "ハード工夫：GPIOの制御信号でファン等を駆動する回路を自作"
     ],
-    "caption": "画面フリーズを防ぎつつ、Raspberry PiのGPIOから自作駆動回路を介して安全に制御します。"
+    "caption": "Raspberry PiのGPIOから自作駆動回路を介して、ファンや開閉モーターを安全に制御します。"
   },
   {
     "kind": "weatherFuture",
-    "seconds": 27,
+    "seconds": 26,
     "label": "10 / WEATHER NEXT STEP",
     "title": "風の温度や通知へ、広がる将来性。",
     "subtitle": "ペルチェ素子を本体へ組み込み済み。制御実装からさらなる拡張へ。",
@@ -157,7 +157,7 @@
   },
   {
     "kind": "knockConcept",
-    "seconds": 32,
+    "seconds": 30,
     "label": "11 / TOBIRA KNOCK",
     "title": "最小のSNSで、最大限「存在」を感じる。",
     "subtitle": "ほこほこ氏のアイディアソン原案を実装。まずは実機動作をご紹介。",
@@ -183,7 +183,7 @@
   },
   {
     "kind": "knockOperation",
-    "seconds": 30,
+    "seconds": 29,
     "label": "12 / KNOCK OPERATION",
     "title": "アイコンを選んで、押して離すだけ。",
     "subtitle": "先ほどの実機動作の仕組み。迷わない操作を、物理的な振動へ。",
@@ -196,7 +196,7 @@
   },
   {
     "kind": "knockNetwork",
-    "seconds": 42,
+    "seconds": 40,
     "label": "13 / KNOCK NETWORK",
     "title": "軽量なMQTTとTLSで、安全・低遅延に中継。",
     "subtitle": "JavaScript → Flask → AWS IoT Core → Raspberry Pi",
@@ -209,7 +209,7 @@
   },
   {
     "kind": "knockReceiver",
-    "seconds": 32,
+    "seconds": 31,
     "label": "14 / KNOCK CONTROL",
     "title": "押した長さを、安定した振動制御へ。",
     "subtitle": "ミリ秒の時間情報をlgpioで駆動し、誤作動を防ぐ工夫を実装。",
@@ -222,7 +222,7 @@
   },
   {
     "kind": "knockFuture",
-    "seconds": 29,
+    "seconds": 28,
     "label": "15 / NEXT STEP",
     "title": "原案の表現と、SNSとしての継続運用へ。",
     "subtitle": "期限内の課題を明確にし、コミュニティで育てる将来像を描く。",
@@ -235,7 +235,7 @@
   },
   {
     "kind": "summary",
-    "seconds": 30,
+    "seconds": 29,
     "label": "16 / WHAT WE BUILT",
     "title": "構想を、動くトビラ型プロダクトへ。",
     "subtitle": "街の空気感と相手の気配を、ひとつのデバイスで実現。",
@@ -248,7 +248,7 @@
   },
   {
     "kind": "closing",
-    "seconds": 35,
+    "seconds": 34,
     "label": "17 / TOBIRAPOLIS",
     "title": "遠くの誰かを、身近に。",
     "subtitle": "プレゼンスゲート / 多様なスキルと共創が、TOBIRAPOLISの魅力を届ける。",

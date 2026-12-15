@@ -201,7 +201,7 @@ def synthesize_sentence(sentence: str):
         outputStereo=False,
         prePhonemeLength=0.05,
         postPhonemeLength=0.05,
-        speedScale=1.0,
+        speedScale=1.05,
     )
     data = api('/synthesis', {'speaker': style['id']}, json.dumps(query).encode())
     with wave.open(io.BytesIO(data), 'rb') as w:
@@ -233,6 +233,7 @@ for scene, section in zip(scenes, sections):
 
     if (
         previous.get('text') == text
+        and abs((previous.get('speedScale') or 0) - 1.05) < 1e-6
         and track.get('highlightFrames')
         and track.get('subtitles')
         and (folder / (scene['kind'] + '.wav')).exists()
@@ -306,7 +307,7 @@ for scene, section in zip(scenes, sections):
             w.setframerate(sample_rate)
             w.writeframes(pcm)
         wav = buffer.getvalue()
-        query_out = {'speedScale': 1.0, 'segments': queries}
+        query_out = {'speedScale': 1.05, 'segments': queries}
 
     scene['seconds'] = math.ceil(duration + lead_frames / fps + 1.0)
     (folder / (scene['kind'] + '.wav')).write_bytes(wav)

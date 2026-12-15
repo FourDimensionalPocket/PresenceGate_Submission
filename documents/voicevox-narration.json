@@ -2,9 +2,9 @@
   {
     "sceneId": "opening",
     "text": "プレゼンスゲート。トビラの向こうに、誰かの明日。｜TOBIRAPOLISが古代ギリシャをモチーフにしているため、外観も神殿の柱や屋根を造形し、石造りの風合いを出す塗装まで丁寧に仕上げました。｜今回は、友達の街の天気映像と送風に加え、ノックを振動で届けるTobiraKnockのアイディアも統合。｜中間報告の構想を、実際に動く体験として形にしました。",
-    "durationSeconds": 30.270666666666667,
-    "sceneSeconds": 32,
-    "speedScale": 1.0,
+    "durationSeconds": 29.076,
+    "sceneSeconds": 31,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -12,19 +12,19 @@
   {
     "sceneId": "concept",
     "text": "ドアに液晶を組み込んで別世界を見せる演出は既存にもありますが、私たちはそこに、離れた仲間の街の未来の天気と風を連動させる工夫を加えました。｜友達が暮らす場所と今日から15日後までの日付を選ぶことで、まるで別の場所、別の時間軸につながるような空気感を体験できます。｜まずは、天気情報を取得してトビラが開閉する実機の動作をご覧ください。",
-    "durationSeconds": 28.062666666666665,
-    "sceneSeconds": 30,
-    "speedScale": 1.0,
+    "durationSeconds": 26.558666666666667,
+    "sceneSeconds": 29,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
   },
   {
     "sceneId": "beforeDemo",
-    "text": "ご覧いただいた通り、操作は土台のツマミを回して押すだけのシンプルな設計です。友達と日付を2ステップで選ぶと、トビラが開いて天気の映像と風が動き出します。｜画面下には操作ガイドやドア動作中の案内を表示し、初めて触る人でも迷わず使える分かりやすさを重視しました。｜終了操作で閉じるほか、60秒間操作がない場合の自動復帰も備えています。ここからは各部の工夫を詳しく解説します。",
-    "durationSeconds": 32.316,
-    "sceneSeconds": 34,
-    "speedScale": 1.0,
+    "text": "ご覧いただいた通り、操作は土台のツマミを回して押すだけのシンプルな設計です。友達と日付を2ステップで選ぶと、トビラが開いて天気の映像と風が動き出します。｜画面下には操作ガイドやドア動作中の案内を表示し、初めて触る人でも迷わず使える分かりやすさを重視しました。｜ここからは各部の工夫を詳しく解説します。",
+    "durationSeconds": 24.392,
+    "sceneSeconds": 27,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -32,9 +32,9 @@
   {
     "sceneId": "flow",
     "text": "ハードウェアは、TOBIRAPOLISのモチーフである古代ギリシャの世界観に合わせ、イオニア式の柱や三角屋根の神殿を造形しました。さらに表面を石造りの風合いに塗装し、作品世界への没入感を高めています。｜中間報告では設計段階だった開閉機構、液晶、送風部も実機として組み上げました。｜ソフトウェアと4種類のVRワールド映像も統合し、一連の体験として動作させています。",
-    "durationSeconds": 31.496,
-    "sceneSeconds": 34,
-    "speedScale": 1.0,
+    "durationSeconds": 29.96,
+    "sceneSeconds": 32,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -42,29 +42,29 @@
   {
     "sceneId": "map",
     "text": "実機で最初に行っていたのが、友達の選択です。地名や座標を入力するのではなく、日本地図に表示された友達の名前を選ぶだけで、天気を取得する場所が決まります。｜誰の街を見ているのかを地図と合わせて直感的に捉えられるようにしました。｜相手が暮らす土地を知ることは、コミュニティ内のメンバー同士のつながりを深める入口になります。",
-    "durationSeconds": 26.184,
-    "sceneSeconds": 28,
-    "speedScale": 1.0,
+    "durationSeconds": 24.893333333333334,
+    "sceneSeconds": 27,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
   },
   {
     "sceneId": "date",
-    "text": "続いて日付を選択します。選べる範囲は、今日から15日後までです。｜友達を選んで場所を決め、ツマミを回して日付を選ぶだけで、「どこの、いつの天気か」が決まります。｜条件が決まると自動的に天気を取得してトビラが開くため、操作から体験まで途切れずにつながります。",
-    "durationSeconds": 21.981333333333332,
-    "sceneSeconds": 24,
-    "speedScale": 1.0,
+    "text": "続いて日付を選択します。｜選べる範囲は、今日から15日後までです。｜友達を選んで場所を決め、ツマミを回して日付を選ぶだけで、「どこの、いつの天気か」が決まります。",
+    "durationSeconds": 13.502666666666666,
+    "sceneSeconds": 16,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
   },
   {
     "sceneId": "data",
-    "text": "選んだ場所と日付を条件に、PythonからWeb APIへ問い合わせて天気情報を取得します。｜取得した予報データをもとに、晴れ・雨・くもり・雪のいずれかに対応づけます。｜単に好みの映像を選ぶのではなく、仲間の街の実際の天気予報と連動させることで、その場所とつながるリアリティを生み出しています。",
-    "durationSeconds": 24.297333333333334,
-    "sceneSeconds": 26,
-    "speedScale": 1.0,
+    "text": "選んだ場所と日付を条件に、PythonからWeb APIへ問い合わせて天気情報を取得します。｜取得した予報データをもとに、晴れ・雨・くもり・雪のいずれかに対応づけます。｜仲間の街の実際の天気予報と連動させることで、その場所とつながるリアリティを生み出しています。",
+    "durationSeconds": 20.468,
+    "sceneSeconds": 23,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -72,29 +72,29 @@
   {
     "sceneId": "worlds",
     "text": "晴れ、雨、くもり、雪の4種類のVRワールドを制作しました。｜Raspberry Pi上でリアルタイムに3D描画を行うと処理負荷やGPUの制約が大きいため、あらかじめVRワールドを撮影して映像素材化し、再生する方式を選びました。｜4種類すべてRaspberry Pi実機での表示動作を確認しており、美しい景色と安定した動作を両立しています。",
-    "durationSeconds": 28.318666666666665,
-    "sceneSeconds": 30,
-    "speedScale": 1.0,
+    "durationSeconds": 26.846666666666668,
+    "sceneSeconds": 29,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
   },
   {
     "sceneId": "wind",
-    "text": "土台に仕込んだファンから、ダクトを通して画面側へ風を送ります。｜天気の映像が表示されたタイミングで送風を自動開始し、トビラの向こうの景色と一緒に風を感じる臨場感を届けます。｜また、終了操作や60秒無操作での復帰、異常発生時には必ずファンを停止する安全制御を組み込んでいます。",
-    "durationSeconds": 23.7,
-    "sceneSeconds": 26,
-    "speedScale": 1.0,
+    "text": "土台に仕込んだファンから、｜ダクトを通して画面側へ風を送ります。｜天気の映像が表示されたタイミングで送風を自動開始し、トビラの向こうの景色と一緒に風を感じる臨場感を届けます。",
+    "durationSeconds": 13.556,
+    "sceneSeconds": 16,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
   },
   {
     "sceneId": "integration",
-    "text": "システムの中核にはRaspberry PiとPythonを選びました。Web API取得、PySide6による画面表示、lgpioによるGPIO制御を1台・1言語でまとめられ、実機統合に適しているためです。｜実装では、通信やGPIOの処理を画面処理と分離し、操作や再生が引っかからないよう工夫しました。｜また、GPIOから直接動かせないファンや開閉モーターを安全に駆動するため、専用の駆動回路を自作しています。",
-    "durationSeconds": 35.08,
-    "sceneSeconds": 37,
-    "speedScale": 1.0,
+    "text": "システムの中核にはRaspberry PiとPythonを選びました。｜Web API取得、PySide6による画面表示、lgpioによるGPIO制御を1台・1言語でまとめられ、実機統合に適しているためです。｜また、GPIOから直接動かせないファンや開閉モーターを安全に駆動するため、専用の駆動回路を自作しています。",
+    "durationSeconds": 25.3,
+    "sceneSeconds": 27,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -102,9 +102,9 @@
   {
     "sceneId": "weatherFuture",
     "text": "さらなる将来性として、風の温度を調整するためのペルチェ素子をすでに本体へ組み込んでいます。｜温度制御ソフトウェアの実装は期限に間に合いませんでしたが、今後は天気情報や気温に応じて風の温度まで再現する計画です。｜さらに将来的には、登録した地域の地震通知や各種センサーとの連携へも発展させられます。",
-    "durationSeconds": 24.681333333333335,
-    "sceneSeconds": 27,
-    "speedScale": 1.0,
+    "durationSeconds": 23.465333333333334,
+    "sceneSeconds": 26,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -112,9 +112,9 @@
   {
     "sceneId": "knockConcept",
     "text": "続いて、TobiraKnockをご紹介します。「最小のSNSで、最大限、存在を感じる」。これは、コミュニティメンバーのほこほこさんがアイディアソンで発表したコンセプトです。｜トビラを介して遠くの人を身近に感じる点で私たちの作品と相性が良く、アイディアをいただいてPresenceGateに実装しました。｜まずは、アプリからノックを送り、実機のトビラが振動する動作をご覧ください。",
-    "durationSeconds": 29.638666666666666,
-    "sceneSeconds": 32,
-    "speedScale": 1.0,
+    "durationSeconds": 28.145333333333333,
+    "sceneSeconds": 30,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -122,9 +122,9 @@
   {
     "sceneId": "knockOperation",
     "text": "先ほどご覧いただいたTobiraKnockの仕組みを解説します。操作はとてもシンプルで、スマホやPCのアプリでアイコンを選び、ノックボタンを押して離すだけです。｜文字入力などの手間がなく、初めて使う人でも直感的に操作でき、相手側にはトビラの振動として分かりやすく気配が届きます。｜現在は開発者が設定した接続先に送信する構成で実装しています。",
-    "durationSeconds": 28.082666666666668,
-    "sceneSeconds": 30,
-    "speedScale": 1.0,
+    "durationSeconds": 26.568,
+    "sceneSeconds": 29,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -132,9 +132,9 @@
   {
     "sceneId": "knockNetwork",
     "text": "通信の仕組みと技術選定の理由です。ブラウザ上のJavaScriptで押下時間を計測し、LAN内のFlaskアプリからAWS IoT CoreへMQTTで送信、Raspberry Piが購読して受け取ります。｜小さなノック情報を少ない通信量で素早く届ける目的に合わせ、スマートホームなどでも実績のあるMQTTを選びました。｜また、PCとRaspberry PiからAWSへの接続は証明書を使ったTLSで保護しつつ、ブラウザ側に証明書を持たせずに済むようFlaskを中継する現実的な構成としています。",
-    "durationSeconds": 39.89066666666667,
-    "sceneSeconds": 42,
-    "speedScale": 1.0,
+    "durationSeconds": 38.06666666666667,
+    "sceneSeconds": 40,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -142,9 +142,9 @@
   {
     "sceneId": "knockReceiver",
     "text": "受信側の制御と実装上の工夫です。メッセージには押していた時間をミリ秒で入れ、たとえば1000ミリ秒なら振動モーターを約1秒間動かします。｜振動中に追加のノックが届いた場合は、キュー制御で停止予定時刻を延長し、既存の振動を短縮しないよう工夫しました。｜さらに、保持メッセージの再配信による誤作動を防ぎ、起動時と終了時は必ずOFFにする安全設計です。",
-    "durationSeconds": 30.173333333333332,
-    "sceneSeconds": 32,
-    "speedScale": 1.0,
+    "durationSeconds": 28.776,
+    "sceneSeconds": 31,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -152,9 +152,9 @@
   {
     "sceneId": "knockFuture",
     "text": "今後の課題と展望です。原案にあったノックの仕方の細かな再現と、トビラのイラストを自分でカスタマイズする機能は、期限内での実装が難しく次の課題としました。｜また現在は固定の接続先のみですが、将来は認証システムを導入し、天気取得の場所登録も含めて、SNSのようにコミュニティ内で継続運用できる形を目指します。",
-    "durationSeconds": 27.224666666666668,
-    "sceneSeconds": 29,
-    "speedScale": 1.0,
+    "durationSeconds": 25.795333333333332,
+    "sceneSeconds": 28,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -162,9 +162,9 @@
   {
     "sceneId": "summary",
     "text": "今回、離れた街の天気を映像と風で感じる体験に、ノックを振動で届けるTobiraKnockを1台のデバイスへ統合しました。｜古代ギリシャをモチーフにした造形と塗装、自作回路、Web API、VRワールド、そして安全なMQTT通信までを組み合わせました。｜目的に合った技術を選び、実際に動くプロダクトとして形にしています。",
-    "durationSeconds": 27.838666666666665,
-    "sceneSeconds": 30,
-    "speedScale": 1.0,
+    "durationSeconds": 26.441333333333333,
+    "sceneSeconds": 29,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47
@@ -172,9 +172,9 @@
   {
     "sceneId": "closing",
     "text": "対外的にはVRイベントの印象が強いTOBIRAPOLISですが、内部では造形や塗装、電子工作のものづくりから、Web API、VR、IoTまで多様なスキルを持つメンバーがシナジーを生んでいます。｜コミュニティのアイディアと技術を、古代ギリシャのモチーフを宿したひとつのトビラにつなぎ、その魅力を内外へ届けます。｜プレゼンスゲート。遠くの誰かを、身近に。｜ご覧いただき、ありがとうございました。",
-    "durationSeconds": 33.245333333333335,
-    "sceneSeconds": 35,
-    "speedScale": 1.0,
+    "durationSeconds": 31.613333333333333,
+    "sceneSeconds": 34,
+    "speedScale": 1.05,
     "speaker": "ナースロボ＿タイプＴ",
     "style": "ノーマル",
     "speakerId": 47

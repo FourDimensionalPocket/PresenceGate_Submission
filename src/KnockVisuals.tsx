@@ -224,7 +224,7 @@ const Cards = ({ future = false }: { future?: boolean }) => (
           [
             "画面と操作",
             "Python / PySide6",
-            "通信・GPIOの処理を画面処理と分離し安定化",
+            "API取得・画面表示・GPIO制御を1言語で統合",
           ],
           [
             "実物へつなぐ",

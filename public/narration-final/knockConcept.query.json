@@ -1,5 +1,5 @@
 {
-  "speedScale": 1.0,
+  "speedScale": 1.05,
   "segments": [
     {
       "accent_phrases": [
@@ -191,7 +191,7 @@
           "is_interrogative": false
         }
       ],
-      "speedScale": 1.0,
+      "speedScale": 1.05,
       "pitchScale": 0.0,
       "intonationScale": 1.0,
       "volumeScale": 1.0,
@@ -478,7 +478,7 @@
           "is_interrogative": false
         }
       ],
-      "speedScale": 1.0,
+      "speedScale": 1.05,
       "pitchScale": 0.0,
       "intonationScale": 1.0,
       "volumeScale": 1.0,
@@ -861,7 +861,7 @@
           "is_interrogative": false
         }
       ],
-      "speedScale": 1.0,
+      "speedScale": 1.05,
       "pitchScale": 0.0,
       "intonationScale": 1.0,
       "volumeScale": 1.0,
@@ -1563,7 +1563,7 @@
           "is_interrogative": false
         }
       ],
-      "speedScale": 1.0,
+      "speedScale": 1.05,
       "pitchScale": 0.0,
       "intonationScale": 1.0,
       "volumeScale": 1.0,
@@ -1989,7 +1989,7 @@
           "is_interrogative": false
         }
       ],
-      "speedScale": 1.0,
+      "speedScale": 1.05,
       "pitchScale": 0.0,
       "intonationScale": 1.0,
       "volumeScale": 1.0,

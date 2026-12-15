@@ -3,51 +3,51 @@
     "sceneId": "opening",
     "file": "narration-final/opening.wav",
     "fromFrame": 20,
-    "version": "249224c6614a",
+    "version": "a03a201c340e",
     "highlightFrames": [
       182,
-      513,
-      769
+      497,
+      741
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 60,
+        "endFrame": 58,
         "text": "プレゼンスゲート。"
       },
       {
-        "startFrame": 62,
-        "endFrame": 144,
+        "startFrame": 60,
+        "endFrame": 138,
         "text": "トビラの向こうに、誰かの明日。"
       },
       {
         "startFrame": 180,
-        "endFrame": 293,
+        "endFrame": 287,
         "text": "TOBIRAPOLISが古代ギリシャをモチーフにしているため、"
       },
       {
-        "startFrame": 293,
-        "endFrame": 391,
+        "startFrame": 287,
+        "endFrame": 381,
         "text": "外観も神殿の柱や屋根を造形し、"
       },
       {
-        "startFrame": 391,
-        "endFrame": 508,
+        "startFrame": 381,
+        "endFrame": 492,
         "text": "石造りの風合いを出す塗装まで丁寧に仕上げました。"
       },
       {
-        "startFrame": 511,
-        "endFrame": 646,
+        "startFrame": 496,
+        "endFrame": 624,
         "text": "今回は、友達の街の天気映像と送風に加え、"
       },
       {
-        "startFrame": 646,
-        "endFrame": 764,
+        "startFrame": 624,
+        "endFrame": 736,
         "text": "ノックを振動で届けるTobiraKnockのアイディアも統合。"
       },
       {
-        "startFrame": 767,
-        "endFrame": 932,
+        "startFrame": 740,
+        "endFrame": 896,
         "text": "中間報告の構想を、実際に動く体験として形にしました。"
       }
     ]
@@ -56,36 +56,36 @@
     "sceneId": "concept",
     "file": "narration-final/concept.wav",
     "fromFrame": 20,
-    "version": "451a9e61a658",
+    "version": "fea7d8aeda24",
     "highlightFrames": [
       22,
-      380,
-      690
+      362,
+      657
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 173,
+        "endFrame": 165,
         "text": "ドアに液晶を組み込んで別世界を見せる演出は既存にもありますが、"
       },
       {
-        "startFrame": 173,
-        "endFrame": 375,
+        "startFrame": 165,
+        "endFrame": 357,
         "text": "私たちはそこに、離れた仲間の街の未来の天気と風を連動させる工夫を加えました。"
       },
       {
-        "startFrame": 379,
-        "endFrame": 568,
+        "startFrame": 360,
+        "endFrame": 540,
         "text": "友達が暮らす場所と今日から15日後までの日付を選ぶことで、まるで別の場所、"
       },
       {
-        "startFrame": 568,
-        "endFrame": 685,
+        "startFrame": 540,
+        "endFrame": 652,
         "text": "別の時間軸につながるような空気感を体験できます。"
       },
       {
-        "startFrame": 689,
-        "endFrame": 866,
+        "startFrame": 655,
+        "endFrame": 821,
         "text": "まずは、天気情報を取得してトビラが開閉する実機の動作をご覧ください。"
       }
     ]
@@ -102,41 +102,36 @@
     "sceneId": "beforeDemo",
     "file": "narration-final/beforeDemo.wav",
     "fromFrame": 20,
-    "version": "51fbc3ee6e34",
+    "version": "fef94392d36b",
     "highlightFrames": [
       22,
-      419,
-      694
+      400,
+      662
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 210,
+        "endFrame": 199,
         "text": "ご覧いただいた通り、操作は土台のツマミを回して押すだけのシンプルな設計です。"
       },
       {
-        "startFrame": 211,
-        "endFrame": 414,
+        "startFrame": 200,
+        "endFrame": 395,
         "text": "友達と日付を2ステップで選ぶと、トビラが開いて天気の映像と風が動き出します。"
       },
       {
-        "startFrame": 418,
-        "endFrame": 548,
+        "startFrame": 398,
+        "endFrame": 523,
         "text": "画面下には操作ガイドやドア動作中の案内を表示し、"
       },
       {
-        "startFrame": 548,
-        "endFrame": 689,
+        "startFrame": 523,
+        "endFrame": 657,
         "text": "初めて触る人でも迷わず使える分かりやすさを重視しました。"
       },
       {
-        "startFrame": 693,
-        "endFrame": 891,
-        "text": "終了操作で閉じるほか、60秒間操作がない場合の自動復帰も備えています。"
-      },
-      {
-        "startFrame": 893,
-        "endFrame": 993,
+        "startFrame": 660,
+        "endFrame": 756,
         "text": "ここからは各部の工夫を詳しく解説します。"
       }
     ]
@@ -145,46 +140,46 @@
     "sceneId": "flow",
     "file": "narration-final/flow.wav",
     "fromFrame": 20,
-    "version": "c6c797486a57",
+    "version": "bbc7d41492b8",
     "highlightFrames": [
       22,
-      522,
-      752
+      497,
+      716
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 61,
+        "endFrame": 58,
         "text": "ハードウェアは、"
       },
       {
-        "startFrame": 61,
-        "endFrame": 191,
+        "startFrame": 58,
+        "endFrame": 182,
         "text": "TOBIRAPOLISのモチーフである古代ギリシャの世界観に合わせ、"
       },
       {
-        "startFrame": 191,
-        "endFrame": 318,
+        "startFrame": 182,
+        "endFrame": 303,
         "text": "イオニア式の柱や三角屋根の神殿を造形しました。"
       },
       {
-        "startFrame": 319,
-        "endFrame": 517,
+        "startFrame": 304,
+        "endFrame": 492,
         "text": "さらに表面を石造りの風合いに塗装し、作品世界への没入感を高めています。"
       },
       {
-        "startFrame": 521,
-        "endFrame": 747,
+        "startFrame": 496,
+        "endFrame": 711,
         "text": "中間報告では設計段階だった開閉機構、液晶、送風部も実機として組み上げました。"
       },
       {
-        "startFrame": 750,
-        "endFrame": 881,
+        "startFrame": 715,
+        "endFrame": 839,
         "text": "ソフトウェアと4種類のVRワールド映像も統合し、"
       },
       {
-        "startFrame": 881,
-        "endFrame": 969,
+        "startFrame": 839,
+        "endFrame": 923,
         "text": "一連の体験として動作させています。"
       }
     ]
@@ -193,41 +188,41 @@
     "sceneId": "map",
     "file": "narration-final/map.wav",
     "fromFrame": 20,
-    "version": "0c67054c04ca",
+    "version": "12889822e217",
     "highlightFrames": [
       22,
-      439,
-      605
+      418,
+      576
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 152,
+        "endFrame": 145,
         "text": "実機で最初に行っていたのが、友達の選択です。"
       },
       {
-        "startFrame": 153,
-        "endFrame": 361,
+        "startFrame": 146,
+        "endFrame": 343,
         "text": "地名や座標を入力するのではなく、日本地図に表示された友達の名前を選ぶだけで、"
       },
       {
-        "startFrame": 361,
-        "endFrame": 434,
+        "startFrame": 343,
+        "endFrame": 413,
         "text": "天気を取得する場所が決まります。"
       },
       {
-        "startFrame": 437,
-        "endFrame": 600,
+        "startFrame": 417,
+        "endFrame": 571,
         "text": "誰の街を見ているのかを地図と合わせて直感的に捉えられるようにしました。"
       },
       {
-        "startFrame": 604,
-        "endFrame": 676,
+        "startFrame": 575,
+        "endFrame": 643,
         "text": "相手が暮らす土地を知ることは、"
       },
       {
-        "startFrame": 676,
-        "endFrame": 810,
+        "startFrame": 643,
+        "endFrame": 771,
         "text": "コミュニティ内のメンバー同士のつながりを深める入口になります。"
       }
     ]
@@ -236,42 +231,32 @@
     "sceneId": "date",
     "file": "narration-final/date.wav",
     "fromFrame": 20,
-    "version": "a5b599203b39",
+    "version": "51f7f96a2f9d",
     "highlightFrames": [
       22,
-      201,
-      453
+      90,
+      194
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 88,
+        "endFrame": 85,
         "text": "続いて日付を選択します。"
       },
       {
-        "startFrame": 89,
-        "endFrame": 196,
+        "startFrame": 88,
+        "endFrame": 189,
         "text": "選べる範囲は、今日から15日後までです。"
       },
       {
-        "startFrame": 200,
-        "endFrame": 375,
+        "startFrame": 193,
+        "endFrame": 360,
         "text": "友達を選んで場所を決め、ツマミを回して日付を選ぶだけで、「どこの、"
       },
       {
-        "startFrame": 375,
-        "endFrame": 448,
+        "startFrame": 360,
+        "endFrame": 429,
         "text": "いつの天気か」が決まります。"
-      },
-      {
-        "startFrame": 451,
-        "endFrame": 590,
-        "text": "条件が決まると自動的に天気を取得してトビラが開くため、"
-      },
-      {
-        "startFrame": 590,
-        "endFrame": 683,
-        "text": "操作から体験まで途切れずにつながります。"
       }
     ]
   },
@@ -279,36 +264,36 @@
     "sceneId": "data",
     "file": "narration-final/data.wav",
     "fromFrame": 20,
-    "version": "fd1ed2aabe2f",
+    "version": "ba17514a093c",
     "highlightFrames": [
       22,
-      244,
-      452
+      234,
+      434
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 92,
+        "endFrame": 89,
         "text": "選んだ場所と日付を条件に、"
       },
       {
-        "startFrame": 92,
-        "endFrame": 239,
+        "startFrame": 89,
+        "endFrame": 229,
         "text": "PythonからWeb APIへ問い合わせて天気情報を取得します。"
       },
       {
-        "startFrame": 242,
-        "endFrame": 447,
+        "startFrame": 233,
+        "endFrame": 429,
         "text": "取得した予報データをもとに、晴れ・雨・くもり・雪のいずれかに対応づけます。"
       },
       {
-        "startFrame": 450,
-        "endFrame": 663,
-        "text": "単に好みの映像を選ぶのではなく、仲間の街の実際の天気予報と連動させることで、"
+        "startFrame": 432,
+        "endFrame": 552,
+        "text": "仲間の街の実際の天気予報と連動させることで、"
       },
       {
-        "startFrame": 663,
-        "endFrame": 753,
+        "startFrame": 552,
+        "endFrame": 638,
         "text": "その場所とつながるリアリティを生み出しています。"
       }
     ]
@@ -317,36 +302,36 @@
     "sceneId": "worlds",
     "file": "narration-final/worlds.wav",
     "fromFrame": 20,
-    "version": "564051b7e846",
+    "version": "be30b35a2ec4",
     "highlightFrames": [
       22,
-      204,
-      619
+      194,
+      589
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 199,
+        "endFrame": 189,
         "text": "晴れ、雨、くもり、雪の4種類のVRワールドを制作しました。"
       },
       {
-        "startFrame": 202,
-        "endFrame": 414,
+        "startFrame": 193,
+        "endFrame": 393,
         "text": "Raspberry Pi上でリアルタイムに3D描画を行うと処理負荷やGPUの制約が大きいため、"
       },
       {
-        "startFrame": 414,
-        "endFrame": 614,
+        "startFrame": 393,
+        "endFrame": 584,
         "text": "あらかじめVRワールドを撮影して映像素材化し、再生する方式を選びました。"
       },
       {
-        "startFrame": 618,
-        "endFrame": 762,
+        "startFrame": 588,
+        "endFrame": 724,
         "text": "4種類すべてRaspberry Pi実機での表示動作を確認しており、"
       },
       {
-        "startFrame": 762,
-        "endFrame": 874,
+        "startFrame": 724,
+        "endFrame": 829,
         "text": "美しい景色と安定した動作を両立しています。"
       }
     ]
@@ -355,37 +340,32 @@
     "sceneId": "wind",
     "file": "narration-final/wind.wav",
     "fromFrame": 20,
-    "version": "a55f543698d5",
+    "version": "f47e3fb7b8db",
     "highlightFrames": [
       22,
-      175,
-      457
+      77,
+      168
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 170,
-        "text": "土台に仕込んだファンから、ダクトを通して画面側へ風を送ります。"
+        "endFrame": 72,
+        "text": "土台に仕込んだファンから、"
       },
       {
-        "startFrame": 173,
-        "endFrame": 316,
+        "startFrame": 76,
+        "endFrame": 163,
+        "text": "ダクトを通して画面側へ風を送ります。"
+      },
+      {
+        "startFrame": 167,
+        "endFrame": 301,
         "text": "天気の映像が表示されたタイミングで送風を自動開始し、"
       },
       {
-        "startFrame": 316,
-        "endFrame": 452,
+        "startFrame": 301,
+        "endFrame": 431,
         "text": "トビラの向こうの景色と一緒に風を感じる臨場感を届けます。"
-      },
-      {
-        "startFrame": 455,
-        "endFrame": 586,
-        "text": "また、終了操作や60秒無操作での復帰、"
-      },
-      {
-        "startFrame": 586,
-        "endFrame": 735,
-        "text": "異常発生時には必ずファンを停止する安全制御を組み込んでいます。"
       }
     ]
   },
@@ -393,51 +373,41 @@
     "sceneId": "integration",
     "file": "narration-final/integration.wav",
     "fromFrame": 20,
-    "version": "0580bf36743f",
+    "version": "85e7eba4b954",
     "highlightFrames": [
       22,
-      535,
-      799
+      141,
+      517
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 142,
+        "endFrame": 136,
         "text": "システムの中核にはRaspberry PiとPythonを選びました。"
       },
       {
-        "startFrame": 143,
-        "endFrame": 294,
+        "startFrame": 140,
+        "endFrame": 285,
         "text": "Web API取得、PySide6による画面表示、"
       },
       {
-        "startFrame": 294,
-        "endFrame": 457,
+        "startFrame": 285,
+        "endFrame": 442,
         "text": "lgpioによるGPIO制御を1台・1言語でまとめられ、"
       },
       {
-        "startFrame": 457,
-        "endFrame": 530,
+        "startFrame": 442,
+        "endFrame": 512,
         "text": "実機統合に適しているためです。"
       },
       {
-        "startFrame": 534,
-        "endFrame": 685,
-        "text": "実装では、通信やGPIOの処理を画面処理と分離し、"
-      },
-      {
-        "startFrame": 685,
-        "endFrame": 794,
-        "text": "操作や再生が引っかからないよう工夫しました。"
-      },
-      {
-        "startFrame": 797,
-        "endFrame": 995,
+        "startFrame": 516,
+        "endFrame": 705,
         "text": "また、GPIOから直接動かせないファンや開閉モーターを安全に駆動するため、"
       },
       {
-        "startFrame": 995,
-        "endFrame": 1076,
+        "startFrame": 705,
+        "endFrame": 783,
         "text": "専用の駆動回路を自作しています。"
       }
     ]
@@ -446,41 +416,41 @@
     "sceneId": "weatherFuture",
     "file": "narration-final/weatherFuture.wav",
     "fromFrame": 20,
-    "version": "2789e3da2a3e",
+    "version": "1704ea331d00",
     "highlightFrames": [
       22,
-      245,
-      542
+      233,
+      516
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 87,
+        "endFrame": 84,
         "text": "さらなる将来性として、"
       },
       {
-        "startFrame": 87,
-        "endFrame": 240,
+        "startFrame": 84,
+        "endFrame": 228,
         "text": "風の温度を調整するためのペルチェ素子をすでに本体へ組み込んでいます。"
       },
       {
-        "startFrame": 244,
-        "endFrame": 384,
+        "startFrame": 232,
+        "endFrame": 365,
         "text": "温度制御ソフトウェアの実装は期限に間に合いませんでしたが、"
       },
       {
-        "startFrame": 384,
-        "endFrame": 537,
+        "startFrame": 365,
+        "endFrame": 511,
         "text": "今後は天気情報や気温に応じて風の温度まで再現する計画です。"
       },
       {
-        "startFrame": 541,
-        "endFrame": 597,
+        "startFrame": 515,
+        "endFrame": 568,
         "text": "さらに将来的には、"
       },
       {
-        "startFrame": 597,
-        "endFrame": 764,
+        "startFrame": 568,
+        "endFrame": 728,
         "text": "登録した地域の地震通知や各種センサーとの連携へも発展させられます。"
       }
     ]
@@ -489,46 +459,46 @@
     "sceneId": "knockConcept",
     "file": "narration-final/knockConcept.wav",
     "fromFrame": 20,
-    "version": "a157b08f98cf",
+    "version": "d4c63407df97",
     "highlightFrames": [
       22,
-      434,
-      728
+      413,
+      692
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 116,
+        "endFrame": 111,
         "text": "続いて、TobiraKnockをご紹介します。"
       },
       {
-        "startFrame": 117,
-        "endFrame": 256,
+        "startFrame": 112,
+        "endFrame": 243,
         "text": "「最小のSNSで、最大限、存在を感じる」。"
       },
       {
-        "startFrame": 257,
-        "endFrame": 284,
+        "startFrame": 245,
+        "endFrame": 270,
         "text": "これは、"
       },
       {
-        "startFrame": 284,
-        "endFrame": 429,
+        "startFrame": 270,
+        "endFrame": 408,
         "text": "コミュニティメンバーのほこほこさんがアイディアソンで発表したコンセプトです。"
       },
       {
-        "startFrame": 433,
-        "endFrame": 613,
+        "startFrame": 412,
+        "endFrame": 583,
         "text": "トビラを介して遠くの人を身近に感じる点で私たちの作品と相性が良く、"
       },
       {
-        "startFrame": 613,
-        "endFrame": 723,
+        "startFrame": 583,
+        "endFrame": 687,
         "text": "アイディアをいただいてPresenceGateに実装しました。"
       },
       {
-        "startFrame": 726,
-        "endFrame": 913,
+        "startFrame": 691,
+        "endFrame": 868,
         "text": "まずは、アプリからノックを送り、実機のトビラが振動する動作をご覧ください。"
       }
     ]
@@ -545,41 +515,41 @@
     "sceneId": "knockOperation",
     "file": "narration-final/knockOperation.wav",
     "fromFrame": 20,
-    "version": "7c0ae72be713",
+    "version": "341f2642af9f",
     "highlightFrames": [
       22,
-      376,
-      686
+      358,
+      651
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 144,
+        "endFrame": 136,
         "text": "先ほどご覧いただいたTobiraKnockの仕組みを解説します。"
       },
       {
-        "startFrame": 145,
-        "endFrame": 301,
+        "startFrame": 138,
+        "endFrame": 286,
         "text": "操作はとてもシンプルで、スマホやPCのアプリでアイコンを選び、"
       },
       {
-        "startFrame": 301,
-        "endFrame": 371,
+        "startFrame": 286,
+        "endFrame": 353,
         "text": "ノックボタンを押して離すだけです。"
       },
       {
-        "startFrame": 375,
-        "endFrame": 546,
+        "startFrame": 356,
+        "endFrame": 518,
         "text": "文字入力などの手間がなく、初めて使う人でも直感的に操作でき、"
       },
       {
-        "startFrame": 546,
-        "endFrame": 681,
+        "startFrame": 518,
+        "endFrame": 646,
         "text": "相手側にはトビラの振動として分かりやすく気配が届きます。"
       },
       {
-        "startFrame": 684,
-        "endFrame": 866,
+        "startFrame": 650,
+        "endFrame": 821,
         "text": "現在は開発者が設定した接続先に送信する構成で実装しています。"
       }
     ]
@@ -588,56 +558,56 @@
     "sceneId": "knockNetwork",
     "file": "narration-final/knockNetwork.wav",
     "fromFrame": 20,
-    "version": "6918b066a7e6",
+    "version": "c87d22e4fa74",
     "highlightFrames": [
       22,
-      497,
-      797
+      475,
+      759
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 111,
+        "endFrame": 107,
         "text": "通信の仕組みと技術選定の理由です。"
       },
       {
-        "startFrame": 112,
-        "endFrame": 228,
+        "startFrame": 109,
+        "endFrame": 218,
         "text": "ブラウザ上のJavaScriptで押下時間を計測し、"
       },
       {
-        "startFrame": 228,
-        "endFrame": 411,
+        "startFrame": 218,
+        "endFrame": 393,
         "text": "LAN内のFlaskアプリからAWS IoT CoreへMQTTで送信、"
       },
       {
-        "startFrame": 411,
-        "endFrame": 492,
+        "startFrame": 393,
+        "endFrame": 470,
         "text": "Raspberry Piが購読して受け取ります。"
       },
       {
-        "startFrame": 496,
-        "endFrame": 661,
+        "startFrame": 474,
+        "endFrame": 630,
         "text": "小さなノック情報を少ない通信量で素早く届ける目的に合わせ、"
       },
       {
-        "startFrame": 661,
-        "endFrame": 792,
+        "startFrame": 630,
+        "endFrame": 754,
         "text": "スマートホームなどでも実績のあるMQTTを選びました。"
       },
       {
-        "startFrame": 796,
-        "endFrame": 822,
+        "startFrame": 758,
+        "endFrame": 783,
         "text": "また、"
       },
       {
-        "startFrame": 822,
-        "endFrame": 1026,
+        "startFrame": 783,
+        "endFrame": 979,
         "text": "PCとRaspberry PiからAWSへの接続は証明書を使ったTLSで保護しつつ、"
       },
       {
-        "startFrame": 1026,
-        "endFrame": 1221,
+        "startFrame": 979,
+        "endFrame": 1166,
         "text": "ブラウザ側に証明書を持たせずに済むようFlaskを中継する現実的な構成としています。"
       }
     ]
@@ -646,46 +616,46 @@
     "sceneId": "knockReceiver",
     "file": "narration-final/knockReceiver.wav",
     "fromFrame": 20,
-    "version": "c424a6d261f1",
+    "version": "9d6e9614473a",
     "highlightFrames": [
       22,
-      362,
-      666
+      344,
+      635
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 116,
+        "endFrame": 110,
         "text": "受信側の制御と実装上の工夫です。"
       },
       {
-        "startFrame": 117,
-        "endFrame": 218,
+        "startFrame": 111,
+        "endFrame": 207,
         "text": "メッセージには押していた時間をミリ秒で入れ、"
       },
       {
-        "startFrame": 218,
-        "endFrame": 357,
+        "startFrame": 207,
+        "endFrame": 339,
         "text": "たとえば1000ミリ秒なら振動モーターを約1秒間動かします。"
       },
       {
-        "startFrame": 361,
-        "endFrame": 559,
+        "startFrame": 343,
+        "endFrame": 533,
         "text": "振動中に追加のノックが届いた場合は、キュー制御で停止予定時刻を延長し、"
       },
       {
-        "startFrame": 559,
-        "endFrame": 661,
+        "startFrame": 533,
+        "endFrame": 630,
         "text": "既存の振動を短縮しないよう工夫しました。"
       },
       {
-        "startFrame": 664,
-        "endFrame": 809,
+        "startFrame": 633,
+        "endFrame": 772,
         "text": "さらに、保持メッセージの再配信による誤作動を防ぎ、"
       },
       {
-        "startFrame": 809,
-        "endFrame": 929,
+        "startFrame": 772,
+        "endFrame": 887,
         "text": "起動時と終了時は必ずOFFにする安全設計です。"
       }
     ]
@@ -694,45 +664,45 @@
     "sceneId": "knockFuture",
     "file": "narration-final/knockFuture.wav",
     "fromFrame": 20,
-    "version": "e68d0abfede3",
+    "version": "99eaa5f3eb36",
     "highlightFrames": [
       22,
-      425
+      402
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 82,
+        "endFrame": 79,
         "text": "今後の課題と展望です。"
       },
       {
-        "startFrame": 83,
-        "endFrame": 194,
+        "startFrame": 80,
+        "endFrame": 184,
         "text": "原案にあったノックの仕方の細かな再現と、"
       },
       {
-        "startFrame": 194,
-        "endFrame": 303,
+        "startFrame": 184,
+        "endFrame": 287,
         "text": "トビラのイラストを自分でカスタマイズする機能は、"
       },
       {
-        "startFrame": 303,
-        "endFrame": 420,
+        "startFrame": 287,
+        "endFrame": 397,
         "text": "期限内での実装が難しく次の課題としました。"
       },
       {
-        "startFrame": 424,
-        "endFrame": 613,
+        "startFrame": 401,
+        "endFrame": 580,
         "text": "また現在は固定の接続先のみですが、将来は認証システムを導入し、"
       },
       {
-        "startFrame": 613,
-        "endFrame": 695,
+        "startFrame": 580,
+        "endFrame": 659,
         "text": "天気取得の場所登録も含めて、"
       },
       {
-        "startFrame": 695,
-        "endFrame": 841,
+        "startFrame": 659,
+        "endFrame": 798,
         "text": "SNSのようにコミュニティ内で継続運用できる形を目指します。"
       }
     ]
@@ -741,36 +711,36 @@
     "sceneId": "summary",
     "file": "narration-final/summary.wav",
     "fromFrame": 20,
-    "version": "d2fdc35a21a3",
+    "version": "0ffc982812c9",
     "highlightFrames": [
       22,
-      321,
-      684
+      305,
+      650
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 164,
+        "endFrame": 156,
         "text": "今回、離れた街の天気を映像と風で感じる体験に、"
       },
       {
-        "startFrame": 164,
-        "endFrame": 316,
+        "startFrame": 156,
+        "endFrame": 300,
         "text": "ノックを振動で届けるTobiraKnockを1台のデバイスへ統合しました。"
       },
       {
-        "startFrame": 319,
-        "endFrame": 510,
+        "startFrame": 304,
+        "endFrame": 484,
         "text": "古代ギリシャをモチーフにした造形と塗装、自作回路、Web API、"
       },
       {
-        "startFrame": 510,
-        "endFrame": 679,
+        "startFrame": 484,
+        "endFrame": 645,
         "text": "VRワールド、そして安全なMQTT通信までを組み合わせました。"
       },
       {
-        "startFrame": 683,
-        "endFrame": 859,
+        "startFrame": 648,
+        "endFrame": 817,
         "text": "目的に合った技術を選び、実際に動くプロダクトとして形にしています。"
       }
     ]
@@ -779,56 +749,56 @@
     "sceneId": "closing",
     "file": "narration-final/closing.wav",
     "fromFrame": 20,
-    "version": "85e0e0b7d2ae",
+    "version": "1eafc10f4529",
     "highlightFrames": [
       22,
-      513,
-      777
+      490,
+      740
     ],
     "subtitles": [
       {
         "startFrame": 20,
-        "endFrame": 164,
+        "endFrame": 158,
         "text": "対外的にはVRイベントの印象が強いTOBIRAPOLISですが、"
       },
       {
-        "startFrame": 164,
-        "endFrame": 350,
+        "startFrame": 158,
+        "endFrame": 334,
         "text": "内部では造形や塗装、電子工作のものづくりから、Web API、VR、"
       },
       {
-        "startFrame": 350,
-        "endFrame": 508,
+        "startFrame": 334,
+        "endFrame": 485,
         "text": "IoTまで多様なスキルを持つメンバーがシナジーを生んでいます。"
       },
       {
-        "startFrame": 512,
-        "endFrame": 580,
+        "startFrame": 489,
+        "endFrame": 553,
         "text": "コミュニティのアイディアと技術を、"
       },
       {
-        "startFrame": 580,
-        "endFrame": 703,
+        "startFrame": 553,
+        "endFrame": 669,
         "text": "古代ギリシャのモチーフを宿したひとつのトビラにつなぎ、"
       },
       {
-        "startFrame": 703,
-        "endFrame": 772,
+        "startFrame": 669,
+        "endFrame": 735,
         "text": "その魅力を内外へ届けます。"
       },
       {
-        "startFrame": 775,
-        "endFrame": 816,
+        "startFrame": 738,
+        "endFrame": 776,
         "text": "プレゼンスゲート。"
       },
       {
-        "startFrame": 817,
-        "endFrame": 886,
+        "startFrame": 778,
+        "endFrame": 842,
         "text": "遠くの誰かを、身近に。"
       },
       {
-        "startFrame": 930,
-        "endFrame": 1021,
+        "startFrame": 886,
+        "endFrame": 972,
         "text": "ご覧いただき、ありがとうございました。"
       }
     ]
