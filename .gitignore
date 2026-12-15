@@ -1,0 +1,29 @@
+# Node.js dependencies and caches
+node_modules/
+.npm/
+.cache/
+*.tsbuildinfo
+
+# Remotion bundles, render output and generated PDFs
+/build/
+/dist/
+/out/
+/output/
+/.remotion/
+
+# Local environment
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local logs and Python caches
+npm-debug.log*
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

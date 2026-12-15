@@ -1,0 +1,262 @@
+[
+  {
+    "kind": "opening",
+    "seconds": 23,
+    "label": "PRESENCE GATE",
+    "title": "トビラの向こうに、誰かの明日。",
+    "subtitle": "プレゼンスゲート / 中間報告の構想から、動く体験へ。",
+    "bullets": [
+      "離れた場所の空気感を伝えるトビラ",
+      "魔法 × 古代ギリシャ × ものづくり",
+      "今回は、天気・送風・ノックをつなぐ"
+    ],
+    "caption": "3Dモデルは設計イメージです。このあと、実機の動作を紹介します。"
+  },
+  {
+    "kind": "concept",
+    "seconds": 25,
+    "label": "01 / CONCEPT",
+    "title": "友達の街を、トビラから感じる。",
+    "subtitle": "「友達の街の明日をのぞく」を、実機の体験へ。",
+    "bullets": [
+      "友達の住む場所と、見たい日付を選ぶ",
+      "取得した天気に合わせて映像を表示",
+      "まずは、選択から開閉までの実機動作を紹介"
+    ],
+    "caption": "次は実機映像です。操作と画面の変化をご覧ください。"
+  },
+  {
+    "kind": "demo",
+    "seconds": 68,
+    "label": "DEMO / ACTUAL DEVICE",
+    "title": "実機動作映像",
+    "subtitle": "PresenceGateの実機動作 / 1倍速",
+    "bullets": [
+      "友達と日付を選択",
+      "天気情報を取得して映像を表示",
+      "終了操作でトビラを閉じる"
+    ],
+    "caption": "実機映像：実機の動画_天気情報.mp4 / 1倍速・元音声ミュート"
+  },
+  {
+    "kind": "beforeDemo",
+    "seconds": 20,
+    "label": "02 / EXPERIENCE REVIEW",
+    "title": "動作を、3つの流れに分けて。",
+    "subtitle": "ご覧いただいた操作から、詳しい仕組みの解説へ。",
+    "bullets": [
+      "① 友達と日付を選択する",
+      "② 天気情報を取得し、対応する映像を表示",
+      "③ 終了操作で、トビラを閉じる"
+    ],
+    "caption": "実機で見た動作を、操作・情報取得・映像と実物の制御に分けて解説します。"
+  },
+  {
+    "kind": "flow",
+    "seconds": 25,
+    "label": "03 / PROGRESS",
+    "title": "中間報告の構想を、実機の体験へ。",
+    "subtitle": "設計・個別実装から、一連の操作と動作へ。",
+    "bullets": [
+      "ハード：開閉・液晶・送風の設計から実機へ",
+      "ソフト：天気取得と、選択・表示を接続",
+      "コンテンツ：天気ごとの世界を制作・収録"
+    ],
+    "caption": "中間報告時点の進捗と、今回制作した内容を対比しています。"
+  },
+  {
+    "kind": "map",
+    "seconds": 25,
+    "label": "04 / PLACE",
+    "title": "地図から、会いに行く相手を選ぶ。",
+    "subtitle": "日本地図に表示された友達の名前を選択。",
+    "bullets": [
+      "名前を選ぶことが、場所の選択になる。",
+      "誰の街を見ているか、地図で捉えられる。",
+      "人と場所を結び付ける入口。"
+    ],
+    "caption": "図は説明用です。友達の名前・地点は実際の登録内容ではありません。"
+  },
+  {
+    "kind": "date",
+    "seconds": 25,
+    "label": "05 / DATE",
+    "title": "次に、見たい日付を選ぶ。",
+    "subtitle": "「どこ」と「いつ」を決めて、天気を取得。",
+    "bullets": [
+      "場所：選択した友達の街",
+      "日付：今日から15日後まで選択",
+      "この2つを、天気情報の取得条件にする。"
+    ],
+    "caption": "選択範囲は、今日から15日後まで。表示の日付は操作説明用の例です。"
+  },
+  {
+    "kind": "data",
+    "seconds": 28,
+    "label": "06 / WEATHER DATA",
+    "title": "選んだ条件を、体験のきっかけに。",
+    "subtitle": "天気情報を取得し、対応する映像を決める。",
+    "bullets": [
+      "場所 ＋ 日付",
+      "天気情報を取得",
+      "取得した天気 → 対応映像を選択"
+    ],
+    "caption": "表示する天気の根拠は、選択した場所・日付から取得した情報です。"
+  },
+  {
+    "kind": "worlds",
+    "seconds": 20,
+    "label": "07 / WORLD MAKING",
+    "title": "4つの天気に、4つの景色。",
+    "subtitle": "雨・雪・くもり・晴れのVRワールドを制作。",
+    "bullets": [
+      "晴れ・雨・曇り・雪のVRワールドを制作",
+      "取得した天気に対応する映像を再生",
+      "選んだ友達の街と日付の景色が、トビラの向こうに"
+    ],
+    "caption": "選んだ友達の街の、その日の天気を映像で体験できます。"
+  },
+  {
+    "kind": "wind",
+    "seconds": 19,
+    "label": "09 / HARDWARE",
+    "title": "映像が始まると、風も動き出す。",
+    "subtitle": "土台のファン → ダクト → 画面側へ送風。",
+    "bullets": [
+      "土台のファンで風を起こす",
+      "ダクトを通して画面側へ送風",
+      "天気映像の再生に合わせて送風"
+    ],
+    "caption": "景色と一緒に、画面側から風が届きます。"
+  },
+  {
+    "kind": "integration",
+    "seconds": 24,
+    "label": "10 / SYSTEM",
+    "title": "天気・映像・送風を、Piでつなぐ。",
+    "subtitle": "情報を取得し、画面と実物の動作へ。",
+    "bullets": [
+      "天気情報：PythonでWeb APIから取得",
+      "画面と操作：Python / PySide6",
+      "自作の駆動回路でファンやモーターを制御"
+    ],
+    "caption": "ラズベリーパイのGPIOから自作回路に制御信号を送ります。"
+  },
+  {
+    "kind": "weatherFuture",
+    "seconds": 20,
+    "label": "10 / WEATHER NEXT STEP",
+    "title": "風の温度まで伝えるために。",
+    "subtitle": "ペルチェ素子を本体に組み込みました。",
+    "bullets": [
+      "送風の温度を調整するための素子を実装",
+      "制御ソフトウェアの実装は期限に間に合わず",
+      "今後は天気情報をもとに風の温度を調整"
+    ],
+    "caption": "次の課題は、ペルチェ素子を制御するソフトウェアです。"
+  },
+  {
+    "kind": "knockConcept",
+    "seconds": 24,
+    "label": "11 / TOBIRA KNOCK",
+    "title": "最小のSNSで、最大限「存在」を感じる。",
+    "subtitle": "TobiraKnock / ほこほこ氏のアイディアをいただいて。",
+    "bullets": [
+      "ノックひとつで、そこにいる気配を届ける。",
+      "「トビラ」を介して存在を感じる点で相性が良い。",
+      "アイディアをいただき、PresenceGateに実装。"
+    ],
+    "caption": "アイディア原案：ほこほこ氏（アイディアソンで発表）。"
+  },
+  {
+    "kind": "knockOperation",
+    "seconds": 21,
+    "label": "12 / KNOCK OPERATION",
+    "title": "アイコンを選んで、ノックする。",
+    "subtitle": "アプリからの操作を、接続先のトビラの振動へ。",
+    "bullets": [
+      "スマートフォン・PCでアイコンを選択",
+      "ノックボタンを押し、離すと送信",
+      "接続先のPiが受信し、トビラが振動"
+    ],
+    "caption": "現在は開発者が設定した接続先にだけ送信できます。"
+  },
+  {
+    "kind": "knockNetwork",
+    "seconds": 34,
+    "label": "13 / KNOCK NETWORK",
+    "title": "小さなメッセージを、クラウド経由で。",
+    "subtitle": "JavaScript → Flask → AWS IoT Core → Raspberry Pi",
+    "bullets": [
+      "押下時間を計測し、FlaskからAWS IoT Coreへ送信",
+      "MQTTは少ない通信量で送信側と購読側をつなぐ",
+      "スマートホームや工場のセンサー監視などで利用"
+    ],
+    "caption": "PC・PiとAWSのMQTT接続は、証明書を使ったTLSで保護しています。"
+  },
+  {
+    "kind": "knockReceiver",
+    "seconds": 23,
+    "label": "14 / KNOCK CONTROL",
+    "title": "押していた長さを、振動の長さへ。",
+    "subtitle": "JSONの時間情報を、PiのGPIO制御へ変換。",
+    "bullets": [
+      "押していた時間をミリ秒で送信",
+      "例：1000msを受け取ると約1秒間の駆動信号",
+      "Pythonで振動モーターを制御"
+    ],
+    "caption": "現行は1回の押下時間を扱います。ノックの仕方の細かな再現は今後の課題です。"
+  },
+  {
+    "kind": "knockDemo",
+    "seconds": 17,
+    "label": "TOBIRA KNOCK / LIVE DEMO",
+    "title": "TobiraKnock 実機動作",
+    "subtitle": "アイコン選択・ノック・トビラの振動 / 1倍速",
+    "bullets": [
+      "アイコンを選択",
+      "押して離すとメッセージを送信",
+      "Piが受信し振動を制御"
+    ],
+    "caption": "提供映像：実機の動画_TobiraKnock.mp4 / 1倍速"
+  },
+  {
+    "kind": "knockFuture",
+    "seconds": 30,
+    "label": "15 / NEXT STEP",
+    "title": "原案の表現を、次の課題へ。",
+    "subtitle": "期限内に再現できなかった2つの機能。",
+    "bullets": [
+      "ノックの仕方を、より細かく再現する",
+      "トビラのイラストを、自分でカスタマイズする",
+      "認証システムを導入し、SNSのような運用へ"
+    ],
+    "caption": "天気取得の場所の登録方法も含め、認証を導入し、SNSのような運用を目指します。"
+  },
+  {
+    "kind": "summary",
+    "seconds": 24,
+    "label": "16 / WHAT WE BUILT",
+    "title": "構想を、動く体験へ。",
+    "subtitle": "街の空気感と、相手の気配をトビラから。",
+    "bullets": [
+      "天気を映像と風で体験",
+      "TobiraKnockで、ノックを振動へ",
+      "Web API・MQTT・GPIOを組み合わせて実装"
+    ],
+    "caption": "TobiraKnockのアイディア原案：ほこほこ氏。未実現の拡張は今後の課題です。"
+  },
+  {
+    "kind": "closing",
+    "seconds": 28,
+    "label": "17 / TOBIRAPOLIS",
+    "title": "遠くの誰かを、身近に。",
+    "subtitle": "プレゼンスゲート",
+    "bullets": [
+      "友達の街を感じ、ノックで気配を届ける。",
+      "ものづくり × Web API × VR × IoT通信",
+      "コミュニティのアイディアと技術を、体験へ。"
+    ],
+    "caption": "ご覧いただき、ありがとうございました。"
+  }
+]

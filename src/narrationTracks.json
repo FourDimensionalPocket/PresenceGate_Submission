@@ -1,0 +1,213 @@
+[
+  {
+    "sceneId": "opening",
+    "file": "narration-final/opening.wav",
+    "fromFrame": 20,
+    "version": "2a336d7d6310",
+    "highlightFrames": [
+      226,
+      342,
+      488
+    ]
+  },
+  {
+    "sceneId": "concept",
+    "file": "narration-final/concept.wav",
+    "fromFrame": 20,
+    "version": "2ab529991b1b",
+    "highlightFrames": [
+      22,
+      229,
+      401
+    ]
+  },
+  {
+    "sceneId": "demo",
+    "file": null,
+    "fromFrame": 20,
+    "version": "",
+    "highlightFrames": []
+  },
+  {
+    "sceneId": "beforeDemo",
+    "file": "narration-final/beforeDemo.wav",
+    "fromFrame": 20,
+    "version": "d05572b264cb",
+    "highlightFrames": [
+      22,
+      131,
+      194
+    ]
+  },
+  {
+    "sceneId": "flow",
+    "file": "narration-final/flow.wav",
+    "fromFrame": 20,
+    "version": "884c915130e9",
+    "highlightFrames": [
+      22,
+      181
+    ]
+  },
+  {
+    "sceneId": "map",
+    "file": "narration-final/map.wav",
+    "fromFrame": 20,
+    "version": "3da651ce1443",
+    "highlightFrames": [
+      22,
+      375,
+      588
+    ]
+  },
+  {
+    "sceneId": "date",
+    "file": "narration-final/date.wav",
+    "fromFrame": 20,
+    "version": "d69a276851c7",
+    "highlightFrames": [
+      22,
+      93,
+      446
+    ]
+  },
+  {
+    "sceneId": "data",
+    "file": "narration-final/data.wav",
+    "fromFrame": 20,
+    "version": "78c6389b638a",
+    "highlightFrames": [
+      22,
+      103,
+      167
+    ]
+  },
+  {
+    "sceneId": "worlds",
+    "file": "narration-final/worlds.wav",
+    "fromFrame": 20,
+    "version": "29663f214a1b",
+    "highlightFrames": [
+      22,
+      293,
+      394
+    ]
+  },
+  {
+    "sceneId": "wind",
+    "file": "narration-final/wind.wav",
+    "fromFrame": 20,
+    "version": "ed81373ff22c",
+    "highlightFrames": [
+      22,
+      81,
+      175
+    ]
+  },
+  {
+    "sceneId": "integration",
+    "file": "narration-final/integration.wav",
+    "fromFrame": 20,
+    "version": "3c0b04010f85",
+    "highlightFrames": [
+      22,
+      244,
+      334
+    ]
+  },
+  {
+    "sceneId": "weatherFuture",
+    "file": "narration-final/weatherFuture.wav",
+    "fromFrame": 20,
+    "version": "daff40449162",
+    "highlightFrames": [
+      22,
+      175,
+      334
+    ]
+  },
+  {
+    "sceneId": "knockConcept",
+    "file": "narration-final/knockConcept.wav",
+    "fromFrame": 20,
+    "version": "c5e63fe4acf2",
+    "highlightFrames": [
+      22,
+      372,
+      565
+    ]
+  },
+  {
+    "sceneId": "knockOperation",
+    "file": "narration-final/knockOperation.wav",
+    "fromFrame": 20,
+    "version": "c423ba87c4e2",
+    "highlightFrames": [
+      22,
+      78,
+      199
+    ]
+  },
+  {
+    "sceneId": "knockNetwork",
+    "file": "narration-final/knockNetwork.wav",
+    "fromFrame": 20,
+    "version": "4557f3417cf0",
+    "highlightFrames": [
+      22,
+      388,
+      674
+    ]
+  },
+  {
+    "sceneId": "knockReceiver",
+    "file": "narration-final/knockReceiver.wav",
+    "fromFrame": 20,
+    "version": "ca78e87b516d",
+    "highlightFrames": [
+      22,
+      163,
+      347
+    ]
+  },
+  {
+    "sceneId": "knockDemo",
+    "file": null,
+    "fromFrame": 20,
+    "version": "",
+    "highlightFrames": []
+  },
+  {
+    "sceneId": "knockFuture",
+    "file": "narration-final/knockFuture.wav",
+    "fromFrame": 20,
+    "version": "3c6bdeee8813",
+    "highlightFrames": [
+      22,
+      127,
+      357
+    ]
+  },
+  {
+    "sceneId": "summary",
+    "file": "narration-final/summary.wav",
+    "fromFrame": 20,
+    "version": "842c7ec8dd7d",
+    "highlightFrames": [
+      22,
+      140,
+      261
+    ]
+  },
+  {
+    "sceneId": "closing",
+    "file": "narration-final/closing.wav",
+    "fromFrame": 20,
+    "version": "6e5347066993",
+    "highlightFrames": [
+      22,
+      134,
+      333
+    ]
+  }
+]
