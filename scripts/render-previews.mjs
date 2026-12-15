@@ -5,6 +5,7 @@ import {
   renderStill,
 } from "@remotion/renderer";
 import fs from "node:fs/promises";
+
 const scenes = JSON.parse(await fs.readFile("src/scenes.json", "utf8"));
 const serveUrl = await bundle({ entryPoint: "src/index.ts" });
 const browser = await openBrowser("chrome", {
@@ -19,16 +20,34 @@ try {
   await fs.mkdir("out/review", { recursive: true });
   let offset = 0;
   for (const [i, s] of scenes.entries()) {
-    await renderStill({
-      serveUrl,
-      composition,
-      puppeteerInstance: browser,
-      frame: offset + 90,
-      output: `out/review/${String(i + 1).padStart(2, "0")}-${s.kind}.png`,
-    });
+    const num = String(i + 1).padStart(2, "0");
+    if (s.kind === "opening") {
+      await renderStill({
+        serveUrl,
+        composition,
+        puppeteerInstance: browser,
+        frame: offset + 50,
+        output: `out/review/${num}-${s.kind}-cover.png`,
+      });
+      await renderStill({
+        serveUrl,
+        composition,
+        puppeteerInstance: browser,
+        frame: offset + 260,
+        output: `out/review/${num}-${s.kind}.png`,
+      });
+    } else {
+      await renderStill({
+        serveUrl,
+        composition,
+        puppeteerInstance: browser,
+        frame: offset + 120,
+        output: `out/review/${num}-${s.kind}.png`,
+      });
+    }
     offset += s.seconds * 30;
   }
-  console.log("Rendered 14 scene previews");
+  console.log(`Rendered previews for ${scenes.length} scenes`);
 } finally {
   await browser.close({ silent: true });
 }

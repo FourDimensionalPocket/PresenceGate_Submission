@@ -26,12 +26,29 @@ export type PresentationProps = {
   demoVideo: string | null;
   narrationEnabled: boolean;
 };
+
+type SubtitleCue = {
+  startFrame: number;
+  endFrame: number;
+  text: string;
+};
+
+type TrackEntry = {
+  sceneId: string;
+  file: string | null;
+  fromFrame: number;
+  version: string;
+  highlightFrames: number[];
+  subtitles?: SubtitleCue[];
+};
+
 const styleCard: React.CSSProperties = {
   background: "#ffffff08",
   border: "1px solid #ffffff19",
   borderRadius: 20,
-  padding: 30,
+  padding: 24,
 };
+
 const Fade = ({
   children,
   delay = 0,
@@ -40,18 +57,82 @@ const Fade = ({
   delay?: number;
 }) => {
   const f = useCurrentFrame();
-  const opacity = interpolate(f, [delay, delay + 18], [0, 1], {
+  const opacity = interpolate(f, [delay, delay + 16], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
   return (
-    <div style={{ opacity, transform: `translateY(${(1 - opacity) * 14}px)` }}>
+    <div style={{ opacity, transform: `translateY(${(1 - opacity) * 12}px)` }}>
       {children}
     </div>
   );
 };
+
+const SubtitleBar = ({
+  sceneId,
+  enabled,
+}: {
+  sceneId: string;
+  enabled: boolean;
+}) => {
+  const f = useCurrentFrame();
+  if (!enabled) return null;
+  const track = (narrationTracks as TrackEntry[]).find(
+    (item) => item.sceneId === sceneId,
+  );
+  const cue = track?.subtitles?.find(
+    (item) => f >= item.startFrame && f < item.endFrame,
+  );
+  if (!cue) return null;
+  const opacity = interpolate(
+    f,
+    [cue.startFrame, cue.startFrame + 4],
+    [0.2, 1],
+    {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    },
+  );
+  return (
+    <div
+      style={{
+        position: "absolute",
+        bottom: 50,
+        left: 86,
+        right: 86,
+        display: "flex",
+        justifyContent: "center",
+        pointerEvents: "none",
+        zIndex: 20,
+      }}
+    >
+      <div
+        style={{
+          opacity,
+          maxWidth: 1620,
+          padding: "13px 34px",
+          borderRadius: 14,
+          background: "rgba(3, 14, 20, 0.92)",
+          border: "1px solid rgba(232, 200, 135, 0.48)",
+          boxShadow: "0 8px 24px rgba(0, 0, 0, 0.5)",
+          color: "#ffffff",
+          fontFamily: font,
+          fontSize: 30,
+          fontWeight: 600,
+          lineHeight: 1.45,
+          textAlign: "center",
+          letterSpacing: 0.4,
+          textShadow: "0 2px 6px rgba(0, 0, 0, 0.65)",
+        }}
+      >
+        {cue.text}
+      </div>
+    </div>
+  );
+};
+
 const WeatherGrid = ({ compact = false }: { compact?: boolean }) => (
-  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20 }}>
+  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
     {[
       ["rain", "雨", "RAIN"],
       ["snow", "雪", "SNOW"],
@@ -62,7 +143,7 @@ const WeatherGrid = ({ compact = false }: { compact?: boolean }) => (
         key={id}
         style={{
           position: "relative",
-          height: compact ? 170 : 205,
+          height: compact ? 160 : 190,
           overflow: "hidden",
           borderRadius: 16,
           border: "1px solid #ffffff22",
@@ -78,14 +159,14 @@ const WeatherGrid = ({ compact = false }: { compact?: boolean }) => (
             bottom: 0,
             left: 0,
             right: 0,
-            padding: "10px 18px",
+            padding: "8px 16px",
             background: "#00181cbb",
-            fontSize: 27,
+            fontSize: 24,
             fontWeight: 700,
           }}
         >
           {jp}{" "}
-          <span style={{ fontSize: 15, color: gold, marginLeft: 12 }}>
+          <span style={{ fontSize: 14, color: gold, marginLeft: 10 }}>
             {en}
           </span>
         </div>
@@ -93,8 +174,9 @@ const WeatherGrid = ({ compact = false }: { compact?: boolean }) => (
     ))}
   </div>
 );
+
 const Steps = ({ labels }: { labels: string[] }) => (
-  <div style={{ display: "flex", gap: 14, alignItems: "stretch", height: 350 }}>
+  <div style={{ display: "flex", gap: 12, alignItems: "stretch", height: 340 }}>
     {labels.map((x, i) => (
       <React.Fragment key={x}>
         <div
@@ -108,22 +190,22 @@ const Steps = ({ labels }: { labels: string[] }) => (
         >
           <div
             style={{
-              fontSize: 65,
+              fontSize: 56,
               color: gold,
               fontWeight: 700,
-              marginBottom: 35,
+              marginBottom: 24,
             }}
           >
             0{i + 1}
           </div>
           <div
-            style={{ fontSize: 34, lineHeight: 1.6, whiteSpace: "pre-line" }}
+            style={{ fontSize: 30, lineHeight: 1.55, whiteSpace: "pre-line" }}
           >
             {x}
           </div>
         </div>
         {i < labels.length - 1 ? (
-          <div style={{ alignSelf: "center", fontSize: 36, color: gold }}>
+          <div style={{ alignSelf: "center", fontSize: 32, color: gold }}>
             →
           </div>
         ) : null}
@@ -131,6 +213,7 @@ const Steps = ({ labels }: { labels: string[] }) => (
     ))}
   </div>
 );
+
 const JapanMap = () => {
   const f = useCurrentFrame();
   const selected = Math.floor(f / 180) % 3;
@@ -144,7 +227,7 @@ const JapanMap = () => {
     (46 - lat) * 38 + 20,
   ];
   return (
-    <div style={{ ...styleCard, position: "relative", height: 430 }}>
+    <div style={{ ...styleCard, position: "relative", height: 420 }}>
       <svg viewBox="0 0 840 590" style={{ width: "100%", height: "100%" }}>
         {map.rings.map((ring, i) => (
           <polygon
@@ -189,10 +272,10 @@ const JapanMap = () => {
       <div
         style={{
           position: "absolute",
-          left: 26,
-          bottom: 18,
+          left: 24,
+          bottom: 14,
           color: muted,
-          fontSize: 19,
+          fontSize: 18,
         }}
       >
         操作イメージ / 名前・地点は説明用
@@ -200,11 +283,12 @@ const JapanMap = () => {
     </div>
   );
 };
+
 const Wind = () => {
   const f = useCurrentFrame();
   const spin = f;
   return (
-    <svg viewBox="0 0 880 460" style={{ width: "100%", height: 440 }}>
+    <svg viewBox="0 0 880 460" style={{ width: "100%", height: 420 }}>
       <rect
         x="210"
         y="355"
@@ -278,152 +362,305 @@ const Wind = () => {
     </svg>
   );
 };
-const ProgressOverview = ({ future = false }: { future?: boolean }) => {
-  const rows = future
-    ? [
-        ["今回の実現", "映像と送風", "操作・開閉・表示・ファンを連動"],
-        ["今後の検証", "風の温度調整", "中間報告で示した体験の発展へ"],
-        ["将来の拡張案", "通知・デバイス連携", "地震情報、振動、各種センサー"],
-      ]
-    : [
-        [
-          "ハードウェア",
-          "機構・液晶・ファンの設計",
-          "開閉・表示・送風を実機で連動",
-        ],
-        ["ソフトウェア", "天気取得の個別実装", "友達・日付選択から映像へ接続"],
-        [
-          "VRコンテンツ",
-          "天気ごとのワールドを制作中",
-          "4種類を制作・収録して素材化",
-        ],
-      ];
-  return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-      {rows.map(([label, before, after]) => (
-        <div key={label} style={{ ...styleCard, padding: "22px 26px" }}>
-          <div style={{ fontSize: 21, color: gold, marginBottom: 12 }}>
+
+const PhotoPair = ({
+  leftSrc,
+  leftLabel,
+  leftLightBg = false,
+  rightSrc,
+  rightLabel,
+}: {
+  leftSrc: string;
+  leftLabel: string;
+  leftLightBg?: boolean;
+  rightSrc: string;
+  rightLabel: string;
+}) => (
+  <div
+    style={{
+      display: "grid",
+      gridTemplateColumns: "1fr 1fr",
+      gap: 18,
+      height: 430,
+    }}
+  >
+    {[
+      { src: leftSrc, label: leftLabel, light: leftLightBg },
+      { src: rightSrc, label: rightLabel, light: false },
+    ].map((item) => (
+      <div
+        key={item.label}
+        style={{
+          position: "relative",
+          borderRadius: 18,
+          overflow: "hidden",
+          border: "1px solid #ffffff28",
+          background: item.light ? "#f5f5f5" : "#04141a",
+          height: "100%",
+        }}
+      >
+        <Img
+          src={staticFile(item.src)}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "contain",
+            padding: "8px 8px 42px",
+            boxSizing: "border-box",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            bottom: 0,
+            padding: "9px 14px",
+            background: "rgba(4, 18, 24, 0.85)",
+            color: gold,
+            fontSize: 18,
+            fontWeight: 700,
+            textAlign: "center",
+          }}
+        >
+          {item.label}
+        </div>
+      </div>
+    ))}
+  </div>
+);
+
+const DesignAndProgress = () => (
+  <div
+    style={{
+      display: "grid",
+      gridTemplateColumns: "0.95fr 1.05fr",
+      gap: 18,
+      height: 430,
+      alignItems: "stretch",
+    }}
+  >
+    <div
+      style={{
+        position: "relative",
+        borderRadius: 18,
+        overflow: "hidden",
+        border: `1px solid ${gold}66`,
+        background: "#04141a",
+      }}
+    >
+      <Img
+        src={staticFile("hardware/device-closed.jpg")}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "contain",
+          padding: "8px 8px 44px",
+          boxSizing: "border-box",
+        }}
+      />
+      <div
+        style={{
+          position: "absolute",
+          left: 0,
+          right: 0,
+          bottom: 0,
+          padding: "10px 14px",
+          background: "rgba(4, 18, 24, 0.86)",
+          color: gold,
+          fontSize: 17,
+          fontWeight: 700,
+          textAlign: "center",
+        }}
+      >
+        古代ギリシャ神殿モチーフ・石造り風塗装
+      </div>
+    </div>
+    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+      {[
+        ["外観・造形", "3D設計モデル", "神殿造形＋石造り風塗装の実機"],
+        ["ハード制御", "開閉・液晶・ファン設計", "実機で一連の動作を統合"],
+        ["ソフト・VR", "天気取得の個別実装", "4種のVR映像と操作を連動"],
+      ].map(([label, before, after]) => (
+        <div
+          key={label}
+          style={{
+            ...styleCard,
+            padding: "14px 18px",
+            flex: 1,
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "center",
+          }}
+        >
+          <div style={{ fontSize: 17, color: gold, marginBottom: 4 }}>
             {label}
           </div>
-          <div style={{ fontSize: 25, color: muted, lineHeight: 1.6 }}>
-            {future ? "" : "中間："}
-            {before}
+          <div style={{ fontSize: 18, color: muted, lineHeight: 1.4 }}>
+            中間：{before}
           </div>
-          <div style={{ fontSize: 27, lineHeight: 1.6 }}>
-            {future ? "" : "今回："}
-            {after}
+          <div style={{ fontSize: 20, lineHeight: 1.45, fontWeight: 700 }}>
+            今回：{after}
           </div>
         </div>
       ))}
     </div>
-  );
-};
+  </div>
+);
+
 const Visual = ({ kind }: { kind: string }) => {
+  if (kind === "opening")
+    return (
+      <PhotoPair
+        leftSrc="models/door-open.png"
+        leftLabel="3D設計イメージ"
+        leftLightBg
+        rightSrc="hardware/device-closed.jpg"
+        rightLabel="塗装仕上げした実機"
+      />
+    );
+  if (kind === "concept")
+    return (
+      <div
+        style={{
+          position: "relative",
+          height: 430,
+          borderRadius: 18,
+          overflow: "hidden",
+          border: `1px solid ${gold}55`,
+          background: "#04141a",
+        }}
+      >
+        <Img
+          src={staticFile("hardware/device-open.jpg")}
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "contain",
+          }}
+        />
+        <div
+          style={{
+            position: "absolute",
+            left: 18,
+            bottom: 14,
+            padding: "7px 14px",
+            borderRadius: 8,
+            background: "rgba(4, 18, 24, 0.85)",
+            color: gold,
+            fontSize: 18,
+            fontWeight: 700,
+          }}
+        >
+          実機動作イメージ（トビラ開放・雨の景色）
+        </div>
+      </div>
+    );
+  if (kind === "closing")
+    return (
+      <PhotoPair
+        leftSrc="hardware/device-closed.jpg"
+        leftLabel="古代ギリシャ神殿の造形・塗装"
+        rightSrc="hardware/device-open.jpg"
+        rightLabel="動くトビラ体験"
+      />
+    );
   if (kind === "beforeDemo")
     return (
       <Steps
         labels={[
-          "場所と日付を\n選択",
-          "天気の映像を\n表示",
-          "終了して\nトビラを閉じる",
+          "ツマミで\n友達と日付を選択",
+          "自動開閉と\n映像・送風",
+          "終了操作や\n60秒無操作で\n自動復帰",
         ]}
       />
     );
-  if (kind === "flow") return <ProgressOverview />;
+  if (kind === "flow") return <DesignAndProgress />;
   if (kind === "weatherFuture")
     return (
       <Steps
         labels={[
-          "ペルチェ素子を\n搭載",
-          "温度制御を\n実装",
-          "風の温度を\n調整",
+          "ペルチェ素子を\n本体へ搭載済",
+          "温度制御で\n温風・冷風へ",
+          "地震通知や\nセンサー連携へ",
         ]}
       />
     );
   if (kind === "integration" || kind.startsWith("knock"))
     return <KnockVisual kind={kind} />;
-  if (kind === "opening" || kind === "closing" || kind === "concept")
-    return (
-      <div style={{ display: "flex", justifyContent: "center", height: 450 }}>
-        <Img
-          src={staticFile("models/door-open.png")}
-          style={{
-            height: "100%",
-            width: "100%",
-            objectFit: "contain",
-            borderRadius: 20,
-            background: "#fff",
-          }}
-        />
-      </div>
-    );
   if (kind === "map") return <JapanMap />;
   if (kind === "worlds" || kind === "playback") return <WeatherGrid />;
   if (kind === "wind") return <Wind />;
   if (kind === "data")
-    return <Steps labels={["場所と日付", "天気を取得", "映像を選択"]} />;
+    return <Steps labels={["場所と日付", "Web APIで\n天気を取得", "4種の映像へ\n自動連動"]} />;
   if (kind === "date")
     return (
-      <div style={{ ...styleCard, height: 420 }}>
-        <div style={{ fontSize: 25, color: gold, marginBottom: 25 }}>
+      <div style={{ ...styleCard, height: 400 }}>
+        <div style={{ fontSize: 23, color: gold, marginBottom: 20 }}>
           日付選択 / 今日から15日後まで
         </div>
-        <div style={{ fontSize: 38, marginBottom: 30 }}>友達 A の街</div>
+        <div style={{ fontSize: 34, marginBottom: 24 }}>友達 A の街</div>
         {["12月15日", "12月16日", "12月17日"].map((x, i) => (
           <div
             key={x}
             style={{
-              padding: 10,
+              padding: "10px 14px",
               background: i === 1 ? gold : "transparent",
               color: i === 1 ? "#08222a" : muted,
               borderRadius: 12,
-              fontSize: 31,
+              fontSize: 29,
               marginBottom: 8,
+              fontWeight: i === 1 ? 700 : 400,
             }}
           >
             {i === 1 ? "▶ " : "　 "}
             {x}
           </div>
         ))}
+        <div style={{ fontSize: 18, color: muted, marginTop: 18 }}>
+          ツマミを回して選択・押して決定
+        </div>
       </div>
     );
   return (
-    <div
-      style={{
-        ...styleCard,
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "center",
-        height: 380,
-        gap: 25,
-      }}
-    >
-      {["友達の街を選ぶ", "天気に応じた景色を見る", "画面からの風を感じる"].map(
-        (x, i) => (
-          <div key={x} style={{ fontSize: 34 }}>
-            <span style={{ color: gold, marginRight: 20 }}>0{i + 1}</span>
-            {x}
+    <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+      {[
+        ["01", "街の空気感を届ける", "友達・日付選択 → 天気API → 4種VR映像・送風"],
+        ["02", "相手の気配を届ける", "TobiraKnock → Flask / AWS IoT Core (MQTT) → 振動"],
+        ["03", "世界観と実機を統一", "古代ギリシャ神殿の造形・塗装・自作回路で動作実証"],
+      ].map(([num, title, detail]) => (
+        <div key={num} style={{ ...styleCard, padding: "18px 22px" }}>
+          <div style={{ fontSize: 24, fontWeight: 700 }}>
+            <span style={{ color: gold, marginRight: 16 }}>{num}</span>
+            {title}
           </div>
-        ),
-      )}
+          <div style={{ fontSize: 19, color: muted, marginTop: 6 }}>
+            {detail}
+          </div>
+        </div>
+      ))}
     </div>
   );
 };
+
 const Page = ({
   index,
   demoVideo,
+  narrationEnabled,
 }: {
   index: number;
   demoVideo: string | null;
+  narrationEnabled: boolean;
 }) => {
   const s = scenes[index];
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const progress = f / (s.seconds * fps);
   const cues =
-    narrationTracks.find((track) => track.sceneId === s.kind)
+    (narrationTracks as TrackEntry[]).find((track) => track.sceneId === s.kind)
       ?.highlightFrames ?? [];
   const stage = cues.filter((frame) => f >= frame).length - 1;
+
   if (s.kind === "knockDemo")
     return (
       <Freeze
@@ -440,6 +677,7 @@ const Page = ({
         </AbsoluteFill>
       </Freeze>
     );
+
   if (s.kind === "demo" && demoVideo)
     return (
       <Freeze
@@ -454,6 +692,7 @@ const Page = ({
         </AbsoluteFill>
       </Freeze>
     );
+
   if (s.kind === "opening" && f < 6 * fps)
     return (
       <AbsoluteFill style={{ background: "#fff" }}>
@@ -464,18 +703,20 @@ const Page = ({
         <div
           style={{
             position: "absolute",
-            left: 45,
-            bottom: 25,
-            padding: "12px 22px",
+            right: 36,
+            bottom: 16,
+            padding: "8px 18px",
             borderRadius: 8,
             background: "#071d26ee",
             color: gold,
             fontFamily: font,
-            fontSize: 25,
+            fontSize: 20,
+            fontWeight: 700,
           }}
         >
           中間報告の振り返り / 今回は、構想から実機の体験へ
         </div>
+        <SubtitleBar sceneId={s.kind} enabled={narrationEnabled} />
       </AbsoluteFill>
     );
 
@@ -486,14 +727,14 @@ const Page = ({
           "radial-gradient(ellipse at 80% 30%, #183d48 0%, #071d26 65%)",
         color: "#f7faf8",
         fontFamily: font,
-        padding: "60px 90px",
+        padding: "40px 86px",
       }}
     >
       <div
         style={{
           display: "flex",
           justifyContent: "space-between",
-          fontSize: 22,
+          fontSize: 20,
           color: gold,
           letterSpacing: 3,
         }}
@@ -501,161 +742,81 @@ const Page = ({
         <span>{s.label}</span>
         <span style={{ color: muted }}>PRESENCE GATE</span>
       </div>
-      {s.kind === "demo" && demoVideo ? (
-        <AbsoluteFill>
-          <OffthreadVideo
-            src={staticFile(demoVideo)}
-            style={{ width: "100%", height: "100%", objectFit: "contain" }}
-          />
-          <div
-            style={{
-              position: "absolute",
-              left: 45,
-              bottom: 30,
-              padding: 15,
-              background: "#001820bb",
-              fontSize: 25,
-            }}
-          >
-            実機動作 / PresenceGate
-          </div>
-        </AbsoluteFill>
-      ) : (
-        <>
-          <Fade>
-            <h1
-              style={{
-                fontSize: 53,
-                lineHeight: 1.4,
-                margin: "35px 0 10px",
-                fontWeight: 700,
-                letterSpacing: 1,
-              }}
-            >
-              {s.title}
-            </h1>
-            <div style={{ fontSize: 29, color: gold, lineHeight: 1.6 }}>
-              {s.subtitle}
-            </div>
-          </Fade>
-          {s.kind === "demo" ? (
-            <div
-              style={{
-                display: "flex",
-                gap: 55,
-                alignItems: "center",
-                marginTop: 50,
-              }}
-            >
+      <Fade>
+        <h1
+          style={{
+            fontSize: 47,
+            lineHeight: 1.32,
+            margin: "18px 0 8px",
+            fontWeight: 700,
+            letterSpacing: 1,
+          }}
+        >
+          {s.title}
+        </h1>
+        <div style={{ fontSize: 25, color: gold, lineHeight: 1.45 }}>
+          {s.subtitle}
+        </div>
+      </Fade>
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "1fr 1fr",
+          gap: 52,
+          alignItems: "center",
+          marginTop: 28,
+        }}
+      >
+        <div>
+          <Visual kind={s.kind} />
+        </div>
+        <div>
+          {s.bullets.map((x, i) => (
+            <Fade key={x} delay={10 + i * 8}>
               <div
                 style={{
-                  ...styleCard,
-                  width: 880,
-                  height: 480,
-                  display: "flex",
-                  flexDirection: "column",
-                  justifyContent: "center",
-                  alignItems: "center",
-                  border: `2px dashed ${gold}88`,
+                  fontSize: 28,
+                  lineHeight: 1.58,
+                  padding: "16px 22px",
+                  marginBottom: 12,
+                  borderLeft: `4px solid ${i === stage ? gold : "#ffffff22"}`,
+                  background: i === stage ? "#ffffff0b" : "transparent",
+                  color: i === stage ? "#ffffff" : muted,
+                  borderRadius: "0 10px 10px 0",
                 }}
               >
-                <div style={{ fontSize: 23, color: gold, letterSpacing: 5 }}>
-                  FOOTAGE PLACEHOLDER
-                </div>
-                <div style={{ fontSize: 58, marginTop: 35 }}>
-                  実機動画 挿入予定
-                </div>
-                <div style={{ fontSize: 30, color: muted, marginTop: 25 }}>
-                  45秒 / 差し替え待ち
-                </div>
-                <div
-                  style={{
-                    fontSize: 75,
-                    color: gold,
-                    marginTop: 28,
-                    fontVariantNumeric: "tabular-nums",
-                  }}
-                >
-                  {String(Math.floor(f / fps)).padStart(2, "0")} / 45
-                </div>
+                {x}
               </div>
-              <div style={{ flex: 1 }}>
-                {s.bullets.map((x, i) => (
-                  <div
-                    key={x}
-                    style={{
-                      fontSize: 29,
-                      lineHeight: 1.8,
-                      padding: "20px 0",
-                      color: i === stage ? gold : muted,
-                    }}
-                  >
-                    {x}
-                  </div>
-                ))}
-              </div>
-            </div>
-          ) : (
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "1fr 1fr",
-                gap: 65,
-                alignItems: "center",
-                marginTop: 48,
-              }}
-            >
-              <div>
-                <Visual kind={s.kind} />
-              </div>
-              <div>
-                {s.bullets.map((x, i) => (
-                  <Fade key={x} delay={12 + i * 10}>
-                    <div
-                      style={{
-                        fontSize: 32,
-                        lineHeight: 1.75,
-                        padding: "22px 24px",
-                        marginBottom: 12,
-                        borderLeft: `3px solid ${i === stage ? gold : "#ffffff22"}`,
-                        background: i === stage ? "#ffffff08" : "transparent",
-                        color: i === stage ? "#ffffff" : muted,
-                      }}
-                    >
-                      {x}
-                    </div>
-                  </Fade>
-                ))}
-              </div>
-            </div>
-          )}
-          <div
-            style={{
-              position: "absolute",
-              bottom: 86,
-              left: 90,
-              right: 90,
-              color: muted,
-              fontSize: 23,
-              lineHeight: 1.5,
-            }}
-          >
-            {s.caption}
-          </div>
-        </>
-      )}
+            </Fade>
+          ))}
+        </div>
+      </div>
       <div
         style={{
           position: "absolute",
-          bottom: 28,
-          left: 90,
-          right: 90,
-          display: "flex",
-          alignItems: "center",
-          gap: 25,
+          bottom: 162,
+          left: 86,
+          right: 86,
+          color: muted,
+          fontSize: 20,
+          lineHeight: 1.4,
         }}
       >
-        <span style={{ fontSize: 20, color: gold }}>
+        {s.caption}
+      </div>
+      <SubtitleBar sceneId={s.kind} enabled={narrationEnabled} />
+      <div
+        style={{
+          position: "absolute",
+          bottom: 18,
+          left: 86,
+          right: 86,
+          display: "flex",
+          alignItems: "center",
+          gap: 22,
+        }}
+      >
+        <span style={{ fontSize: 18, color: gold }}>
           {String(index + 1).padStart(2, "0")} / {scenes.length}
         </span>
         <div style={{ height: 3, flex: 1, background: "#ffffff18" }}>
@@ -667,11 +828,12 @@ const Page = ({
             }}
           />
         </div>
-        <span style={{ fontSize: 18, color: muted }}>プレゼンスゲート</span>
+        <span style={{ fontSize: 17, color: muted }}>プレゼンスゲート</span>
       </div>
     </AbsoluteFill>
   );
 };
+
 export const VoiceCredit = () => (
   <AbsoluteFill
     style={{
@@ -710,7 +872,11 @@ export const PresenceGatePresentation = ({
         offset += s.seconds * 30;
         return (
           <Sequence key={s.kind} from={start} durationInFrames={s.seconds * 30}>
-            <Page index={index} demoVideo={demoVideo} />
+            <Page
+              index={index}
+              demoVideo={demoVideo}
+              narrationEnabled={narrationEnabled}
+            />
             <Narration sceneId={s.kind} enabled={narrationEnabled} />
           </Sequence>
         );
@@ -723,6 +889,7 @@ export const PresenceGatePresentation = ({
     </AbsoluteFill>
   );
 };
+
 export const MyComposition = () => (
   <Composition
     id="PresenceGateFinal"
