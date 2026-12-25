@@ -693,33 +693,6 @@ const Page = ({
       </Freeze>
     );
 
-  if (s.kind === "opening" && f < 6 * fps)
-    return (
-      <AbsoluteFill style={{ background: "#fff" }}>
-        <Img
-          src={staticFile("reference/interim-cover.jpg")}
-          style={{ width: "100%", height: "100%", objectFit: "contain" }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            right: 36,
-            bottom: 16,
-            padding: "8px 18px",
-            borderRadius: 8,
-            background: "#071d26ee",
-            color: gold,
-            fontFamily: font,
-            fontSize: 20,
-            fontWeight: 700,
-          }}
-        >
-          中間報告の振り返り / 今回は、構想から実機の体験へ
-        </div>
-        <SubtitleBar sceneId={s.kind} enabled={narrationEnabled} />
-      </AbsoluteFill>
-    );
-
   return (
     <AbsoluteFill
       style={{
